@@ -19,7 +19,7 @@ Follow the docs, in this order. Do not treat `./scripts/system/start-full-setup.
 3. Build and run `miner` from this repo: https://docs.hippius.com/earn/arion/running-miner
 4. What a miner is, and the hardware list: https://docs.hippius.com/earn/storage-miner
 
-The Ansible repo https://github.com/thenervelab/hippius-storage-miner deploys the older IPFS miner. Do not use it for a new machine. The old `hipc` CLI is deprecated: https://docs.hippius.com/cli/usage
+The Ansible repo https://github.com/thenervelab/hippius-storage-miner deploys the older IPFS miner. Do not use it for a new machine. The IPFS-era `hipc` CLI (versions 0.0.x and 0.1.x, with commands such as `hipc storage pin`) is deprecated; the current `hippius` CLI (0.29.0 and later) is not: https://docs.hippius.com/cli/usage#older-cli-and-sdk-packages
 
 There is no public ROI calculator. Do not estimate earnings. https://docs.hippius.com/learn/weights
 
